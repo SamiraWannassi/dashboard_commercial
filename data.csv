@@ -1,1 +1,13 @@
-
+ID_Document,Type,Client,Date_Emission,Montant_HT,Statut,Jours_Retard
+DEV-2026-01,Devis,STEG Tunisie,2026-10-01,4500,Accepté,0
+FAC-2026-01,Facture,STEG Tunisie,2026-10-05,4500,Payée,0
+DEV-2026-02,Devis,Société Maghreb Élec,2026-10-10,2800,Accepté,0
+FAC-2026-02,Facture,Société Maghreb Élec,2026-10-12,2800,Impayée,48
+DEV-2026-03,Devis,Industrie Tunisienne,2026-10-15,6200,En attente,0
+DEV-2026-04,Devis,Groupe Médical Sud,2026-10-20,3100,Accepté,0
+FAC-2026-03,Facture,Groupe Médical Sud,2026-10-22,3100,Impayée,35
+DEV-2026-05,Devis,Atelier Mécanique Nord,2026-11-01,1950,Refusé,0
+DEV-2026-06,Devis,Laboratoire Central,2026-11-05,5400,Accepté,0
+FAC-2026-04,Facture,Laboratoire Central,2026-11-08,5400,Payée,0
+DEV-2026-07,Devis,Carthage Maintenance,2026-11-12,3750,Accepté,0
+FAC-2026-05,Facture,Carthage Maintenance,2026-11-15,3750,Impayée,15
